@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/binomarac/echovoice/releases/download/v1.6/echovoice-pokka-v1.6.apk",
-  "sha256": "a164f3ae7f491bdc8158c1cf6bfaa0d34a517db1a93d3b47a0ee37341b2f1ce8",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apkUrl": "https://github.com/binomarac/echovoice/releases/download/v1.7/echovoice-pokka-v1.7.apk",
+  "sha256": "7a7e2dedfa495de69cfe18c24f526928df03666d42c32b2308267dfe36a03d26",
   "sizeBytes": 172968204,
-  "notes": "Fixed long-text scrolling: the editor now scrolls itself without moving the page. Removed mic and clear buttons, kept a clear Paste button."
+  "notes": "Voice cards show Female/Male voice. Generation popup shows percentage and estimated time only. Language picker stays open until Done, languages sorted A-Z. Empty text editor, and long-press text selection with Select all and Delete."
 }
