@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/binomarac/echovoice/releases/download/v1.5/echovoice-pokka-v1.5.apk",
-  "sha256": "1b161ffe183b175fc25139ec17772ce68852583a115c0fd95218337f6e5539f4",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/binomarac/echovoice/releases/download/v1.6/echovoice-pokka-v1.6.apk",
+  "sha256": "a164f3ae7f491bdc8158c1cf6bfaa0d34a517db1a93d3b47a0ee37341b2f1ce8",
   "sizeBytes": 172968204,
-  "notes": "Smooth transitions between screens and popups, and fixed scrolling inside long text so you can return to the first line."
+  "notes": "Fixed long-text scrolling: the editor now scrolls itself without moving the page. Removed mic and clear buttons, kept a clear Paste button."
 }
