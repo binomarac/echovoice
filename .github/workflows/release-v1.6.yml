@@ -1,0 +1,21 @@
+name: Publish v1.6 APK
+on:
+  workflow_dispatch:
+  push:
+    paths: ['parts-v1.6/**', '.github/workflows/release-v1.6.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble APK
+        run: |
+          cat parts-v1.6/part-* > echovoice-pokka-v1.6.apk
+          echo "a164f3ae7f491bdc8158c1cf6bfaa0d34a517db1a93d3b47a0ee37341b2f1ce8  echovoice-pokka-v1.6.apk" | sha256sum -c -
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.6 echovoice-pokka-v1.6.apk --title "EchoVoice Pokka v1.6" --notes "Fixed long-text editor scrolling; Paste button only." || gh release upload v1.6 echovoice-pokka-v1.6.apk --clobber
