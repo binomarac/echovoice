@@ -1,0 +1,8 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://github.com/binomarac/echovoice/releases/download/v1.5/echovoice-pokka-v1.5.apk",
+  "sha256": "1b161ffe183b175fc25139ec17772ce68852583a115c0fd95218337f6e5539f4",
+  "sizeBytes": 172968204,
+  "notes": "Smooth transitions between screens and popups, and fixed scrolling inside long text so you can return to the first line."
+}
