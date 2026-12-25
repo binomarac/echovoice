@@ -1,0 +1,21 @@
+name: Publish v1.7 APK
+on:
+  workflow_dispatch:
+  push:
+    paths: ['parts-v1.7/**', '.github/workflows/release-v1.7.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reassemble APK
+        run: |
+          cat parts-v1.7/part-* > echovoice-pokka-v1.7.apk
+          echo "7a7e2dedfa495de69cfe18c24f526928df03666d42c32b2308267dfe36a03d26  echovoice-pokka-v1.7.apk" | sha256sum -c -
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.7 echovoice-pokka-v1.7.apk --title "EchoVoice Pokka v1.7" --notes "Voice cards show Female/Male voice. Generation popup shows percentage and estimated time only. Language picker stays open until Done, languages sorted A-Z. Empty text editor, and long-press text selection with Select all and Delete." || gh release upload v1.7 echovoice-pokka-v1.7.apk --clobber
